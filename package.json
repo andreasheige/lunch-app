@@ -17,10 +17,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@cloudflare/workers-types": "5.20261125.1",
+    "@cloudflare/workers-types": "5.20261201.1",
     "@types/node": "26.6.11",
-    "astro": "7.4.13",
-    "playwright": "1.65.1",
+    "astro": "7.4.14",
+    "playwright": "1.65.2",
     "typescript": "7.0.2"
   },
   "dependencies": {
