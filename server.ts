@@ -6,6 +6,7 @@ import { addDiets } from './src/server/diet.ts';
 import { getLunch, parseCaptured } from './src/server/lunch.ts';
 import { GIT_LOG_FORMAT, groupReleases, parseCommitLog, toPosts } from './src/server/releases.ts';
 import type { Weekday } from './src/shared/types.ts';
+import { DISPLAY_PATH, winterRedirect } from './src/shared/winter-break.ts';
 
 const DAYS: Record<string, Weekday | undefined> = {
   mon: 'Måndag',
@@ -24,6 +25,7 @@ const TYPES: Record<string, string> = {
   '.js': 'text/javascript',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.webmanifest': 'application/manifest+json',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
@@ -31,6 +33,13 @@ const TYPES: Record<string, string> = {
 
 const server = http.createServer(async (req, res) => {
   const { pathname, searchParams } = new URL(req.url ?? '/', 'http://localhost');
+
+  // Keep the display directly previewable on the dev server outside the break.
+  const redirect = winterRedirect(pathname);
+  if (redirect && pathname !== DISPLAY_PATH && (req.method === 'GET' || req.method === 'HEAD')) {
+    res.writeHead(302, { location: redirect, 'cache-control': 'no-store' });
+    return res.end();
+  }
 
   if (pathname === '/lunch.json') {
     const captured = await fs.readFile(path.join(import.meta.dirname, 'captured.json'), 'utf8').catch(() => null);

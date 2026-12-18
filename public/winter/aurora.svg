@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" preserveAspectRatio="none">
+  <title>Northern lights</title>
+  <defs>
+    <linearGradient id="veil" x2="0.08" y2="1">
+      <stop stop-color="#35e5b3" stop-opacity="0"/>
+      <stop offset=".76" stop-color="#00d694" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#72ffce" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#57d2ff" stop-opacity=".18"/>
+      <stop offset=".18" stop-color="#65f8af" stop-opacity=".56"/>
+      <stop offset=".38" stop-color="#49dbcd"/>
+      <stop offset=".7" stop-color="#659eef" stop-opacity=".57"/>
+      <stop offset="1" stop-color="#17d49f"/>
+    </linearGradient>
+    <pattern id="rays" width="79" height="600" patternUnits="userSpaceOnUse" patternTransform="skewX(-11)">
+      <path d="M0 0h8v600H0zm19 0h17v600H19zm26 0h4v600h-4zm10 0h11v600H55z" fill="#051c3a" opacity=".22"/>
+    </pattern>
+    <path id="curtain" d="M-50 386Q167 247 278 230C440 205 302 319 480 242S765 -40 949 56Q1090 136 1260 44V-245H-50Z"/>
+    <mask id="fade">
+      <use href="#curtain" fill="url(#veil)" style="mask-type:alpha"/>
+      <use href="#curtain" fill="url(#rays)"/>
+    </mask>
+    <filter id="soft" x="-25%" y="-50%" width="150%" height="200%">
+      <feGaussianBlur stdDeviation="7 14"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft)">
+    <path fill="url(#veil)" opacity=".34" d="M-10 280Q160 120 265 159T533 92L745 -10H-10Z"/>
+    <use href="#curtain" fill="url(#fold)" mask="url(#fade)" opacity=".75"/>
+    <path fill="url(#veil)" opacity=".94" d="M-40 407C235 255 341 421 490 286S832 104 970 205S1152 383 1260 360V27Q1116 154 970 28C779 -90 618 168 454 147S165 260 -40 240Z"/>
+  </g>
+</svg>

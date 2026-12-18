@@ -5,3 +5,5 @@ node_modules/
 captured.json
 .astro/
 build-failures.json
+.DS_Store
+/code-factory-alla-bilder/

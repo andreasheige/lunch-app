@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 184" preserveAspectRatio="none">
+  <title>Snowy firs and a cabin by a frozen lake</title>
+  <defs>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#38728b"/>
+      <stop offset=".46" stop-color="#183653"/>
+      <stop offset="1" stop-color="#081b31"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1">
+      <stop stop-color="#83bfd0"/>
+      <stop offset="1" stop-color="#365781"/>
+    </linearGradient>
+    <linearGradient id="fire" x2="0" y2="1">
+      <stop stop-color="#ffac46"/>
+      <stop offset="1" stop-color="#fff5aa"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffb237" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff7632" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Spruces share the same stepped silhouette at several depths. -->
+    <path id="pine" d="M0 0h-2v-7h-13v-2h3v-4h3v-4h2v-2h-6v-2h3v-4h2v-4h2v-2h-5v-2h3v-4h2v-4h2v-2h-4v-3h3v-5h2v-4h2v-9h2v9h2v4h2v5h3v3h-4v2h2v4h2v4h3v2h-5v2h2v4h2v4h3v2H7v2h2v4h3v4h3v2H2v7Z"/>
+    <g id="fir">
+      <use xlink:href="#pine"/>
+      <path fill="currentColor" d="M-1 -65h2v10h2v6h-3v-3h-2v5h-3v-5h2v-4h2zM-2 -46h2v5h-2v4h-3v3h-4v-3h2v-4h3v-2h2zM3 -39h3v4h2v2H3zM-2 -33v4h-2v4h-3v3h-5v-2h2v-3h3v-4h3v-2zM0 -26h3v4h3v2H0zM-5 -19h3v5h-4v3h-3v2h-6v-2h3v-3h3v-3h4zM5 -17h3v4h3v3H7v-2H5z"/>
+    </g>
+    <g id="forest">
+      <use xlink:href="#pine" transform="scale(.56)"/>
+      <use xlink:href="#pine" transform="translate(9) scale(.43)"/>
+      <use xlink:href="#pine" transform="translate(19) scale(.68)"/>
+      <use xlink:href="#pine" transform="translate(28) scale(.48)"/>
+      <use xlink:href="#pine" transform="translate(35) scale(.35)"/>
+      <use xlink:href="#pine" transform="translate(41) scale(.45)"/>
+      <use xlink:href="#pine" transform="translate(50) scale(.55)"/>
+      <use xlink:href="#pine" transform="translate(60) scale(.4)"/>
+    </g>
+    <g id="ridge">
+      <use xlink:href="#forest"/>
+      <use xlink:href="#forest" transform="translate(126) scale(-1 .82)"/>
+      <use xlink:href="#forest" x="125"/>
+      <use xlink:href="#forest" transform="translate(243) scale(-1 .72)"/>
+    </g>
+    <g id="window">
+      <rect x="-2" y="-2" width="14" height="16" fill="#22364c"/>
+      <rect width="10" height="12" fill="url(#fire)"/>
+      <path stroke="#884127" d="M5 0v12M0 6h10"/>
+      <path fill="#badada" d="M-2 12h14v2H-2z"/>
+      <circle cx="5" cy="5" r="15" fill="url(#light)" opacity=".55"/>
+    </g>
+    <g id="cabin">
+      <!-- Chimney smoke and log walls. -->
+      <path fill="#b7e5df" opacity=".34" d="M61 3v-7h4v-4h6v-3h-5v-5h8v-4h7v3h-4v4h-6v1h6v5h-5v3h-4v4h-3v3z"/>
+      <path fill="#b7e5df" opacity=".18" d="M82 -23v-5h8v-4h10v3h-6v4h-7v2z"/>
+      <path fill="#863732" d="M4 28h83v30H4zM4 28l23 -23 23 23z"/>
+      <path fill="#432b38" d="M47 29h40v29H47z"/>
+      <path fill="#b65332" d="M8 32h3v23H8zM15 27h3v28h-3zM24 23h3v32h-3zM32 22h3v33h-3zM39 28h3v27h-3z"/>
+      <path fill="#12263c" d="M-3 31L26 1H68L95 31H47L26 10L4 33z"/>
+      <path fill="#94c2d5" d="M-5 28L24 0H69L97 28H46L26 7L4 29z"/>
+      <path fill="#51779f" d="M35 8h12v3h8v3h19v3h9v3h6v5H51z"/>
+      <path fill="#d2e8e8" d="M-5 28L24 0H69L75 6H38l-3 -2H24L0 28zM45 25h50v4H78v2h-6v-2H57v2h-3v-2h-9z"/>
+      <path fill="#263348" d="M58 -6h9v18h-9z"/>
+      <path fill="#692e2c" d="M59 -6h5v17h-5z"/>
+      <path fill="#c6e4e6" d="M56 -8h13v3H56z"/>
+      <use xlink:href="#window" x="10" y="36"/>
+      <use xlink:href="#window" x="31" y="36"/>
+      <use xlink:href="#window" x="54" y="36"/>
+      <use xlink:href="#window" x="72" y="36"/>
+      <use xlink:href="#window" transform="translate(22 18) scale(.75)"/>
+      <path fill="#ffb449" d="M2 32h2v2H2zm4 -4h2v2H6zm4 -4h2v2h-2zm4 -4h2v2h-2zm4 -4h2v2h-2zm4 -4h2v2h-2zm4 -4h2v2h-2zm4 4h2v2h-2zm4 4h2v2h-2zm4 4h2v2h-2zm4 4h2v2h-2zm4 4h2v2h-2z"/>
+    </g>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <!-- Far mountains and their blue shadows. -->
+    <path fill="#244761" d="M0 41l29 -13 21 9 10 -3 26 15 34 -9 12 4 22 -6 33 12 38 -18 13 3 30 -15 31 16 15 -2 48 20 52 -22 51 24 118 -31 57 21v88H0z"/>
+    <path fill="#54879b" opacity=".8" d="M0 41l29 -13 21 9 10 -3 26 15 -23 -9 -6 4 -14 -7 -8 2 -6 -6 -17 10zM185 51l40 -19 13 3 30 -15 31 16 15 -2 34 14 -35 -10 -10 3 -32 -12 7 11 -19 -11 -17 13 -15 -5z"/>
+    <path fill="#18354f" d="M0 56l50 -6 40 14 20 -4 45 12 27 -10 24 -5 19 3 42 -13 39 13 49 -6 48 10 69 -22 92 14 36 -20 40 14v73H0z"/>
+    <g fill="#183b50">
+      <use xlink:href="#ridge" transform="translate(0 90) scale(.93 .7)"/>
+      <use xlink:href="#ridge" transform="translate(219 84) scale(1 .63)"/>
+      <use xlink:href="#ridge" transform="translate(442 75) scale(1 .62)"/>
+    </g>
+    <g fill="#102c42">
+      <use xlink:href="#ridge" transform="translate(0 99) scale(1 1.15)"/>
+      <use xlink:href="#ridge" transform="translate(236 96) scale(1 .82)"/>
+      <use xlink:href="#ridge" transform="translate(468 99) scale(1 1.16)"/>
+    </g>
+    <path fill="#112d43" d="M0 88h640v27H0z"/>
+    <path fill="url(#lake)" d="M0 101h640v83H0z"/>
+    <path fill="#73a5b7" opacity=".7" d="M0 101h350v1H0zm206 8h79v1h-79zm42 4h18v2h-18zm24 8h65v1h-65zm-62 6h51v1h-51zm58 15h87v2h-87zm-156 5h135v1H112zm33 4h62v1h-62zm122 9h43v1h-43zm234 -49h139v1H501z"/>
+    <path fill="#ffcb68" d="M228 93h2v2h-2zm5 0h2v2h-2zm15 -4h3v3h-3zm6 0h3v3h-3zm20 4h2v2h-2zm8 -1h3v2h-3zm40 -2h3v2h-3z"/>
+    <path fill="#ffc16b" opacity=".55" d="M225 106h11v1h-11zm21 -3h14v1h-14zm4 3h7v1h-7zm-1 4h5v1h-5zm29 -3h8v1h-8z"/>
+    <path fill="#0d273c" d="M0 98h120v3h46v4h25v5h34v3h17v4h-39v3H92v7H0z"/>
+    <g color="#48749b" fill="#102539">
+      <use xlink:href="#fir" transform="translate(37 115) scale(1.48)"/>
+      <use xlink:href="#fir" transform="translate(68 106) scale(1.07)"/>
+      <use xlink:href="#fir" transform="translate(90 104) scale(1.27)"/>
+      <use xlink:href="#fir" transform="translate(177 104) scale(1.1)"/>
+      <use xlink:href="#fir" transform="translate(194 111) scale(.87)"/>
+      <use xlink:href="#fir" transform="translate(212 114) scale(.52)"/>
+    </g>
+    <use xlink:href="#cabin" transform="translate(95 64) scale(.84)"/>
+    <path fill="url(#snow)" d="M0 105h42v-4h29v4h27v4h13v-2h28v3h27v3h40v2h16v3h-40v4h-15v5h-39v6H0z"/>
+    <ellipse cx="130" cy="112" rx="39" ry="7" fill="url(#light)" opacity=".75"/>
+    <path fill="#112741" d="M0 120h36v-3h33v4h51v4h42v5h-27v6H0z"/>
+    <path fill="#678ba9" d="M0 126h34v2h27v2h28v2h42v-1h28v2h-9v2h-24v3H81v-2H0z"/>
+    <path fill="#d99549" opacity=".42" d="M100 140h34v2h-34zm7 5h12v2h-12zm19 -1h9v2h-9zm-11 5h17v1h-17zm-6 4h12v2h-12z"/>
+    <g color="#32607e" fill="#0b2033">
+      <use xlink:href="#fir" transform="translate(77 121) scale(1.24)"/>
+      <use xlink:href="#fir" transform="translate(177 124) scale(.65)"/>
+      <use xlink:href="#fir" transform="translate(18 154) scale(2.26)"/>
+      <use xlink:href="#fir" transform="translate(46 148) scale(1.6)"/>
+      <use xlink:href="#fir" transform="translate(623 139) scale(1.92)"/>
+      <use xlink:href="#fir" transform="translate(595 142) scale(.99)"/>
+    </g>
+    <path fill="#254666" d="M0 130l94 22 59 12 69 1 98 -24 144 15 176 -37v65H0z"/>
+    <path fill="#0a1a2e" d="M0 133l100 25 52 9 98 3 81 -19 129 19 180 -42v56H0z"/>
+    <g fill="#071729" color="#1e3d59">
+      <use xlink:href="#fir" transform="translate(4 184) scale(2.32)"/>
+      <use xlink:href="#fir" transform="translate(56 182) scale(1.32)"/>
+      <use xlink:href="#fir" transform="translate(81 180) scale(.8)"/>
+      <use xlink:href="#fir" transform="translate(235 196) scale(.86)"/>
+      <use xlink:href="#fir" transform="translate(256 195) scale(1.12)"/>
+      <use xlink:href="#fir" transform="translate(273 181) scale(.8)"/>
+      <use xlink:href="#fir" transform="translate(291 178) scale(1.3)"/>
+      <use xlink:href="#fir" transform="translate(603 185) scale(1.5)"/>
+      <use xlink:href="#fir" transform="translate(635 184) scale(2.14)"/>
+    </g>
+  </g>
+</svg>
