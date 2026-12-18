@@ -1,0 +1,199 @@
+/* Seasonal colours follow the existing light/dark switch. Keep diet, rating and status colours intact. */
+body {
+  --bg: light-dark(#fcf8ef, #0d211e);
+  --surface: light-dark(#fffefa, #162e2a);
+  --surface-muted: light-dark(#e6f0e5, #214239);
+  --border: light-dark(#e6decb, #324b43);
+  --border-strong: light-dark(#dacfba, #496059);
+  --neutral: light-dark(#f0e9de, #253e37);
+  --control-hover: var(--surface-muted);
+  --text: light-dark(#22332d, #fff8e9);
+  --muted: light-dark(#60645b, #b8c8be);
+  --ink: light-dark(#124e3d, #f8efda);
+  --on-ink: light-dark(#fffaf0, #103d32);
+}
+
+.wordmark,
+h1 {
+  color: var(--ink);
+}
+
+.wordmark {
+  position: relative;
+  font-size: clamp(1.2rem, 3.6vw, 1.65rem);
+}
+
+.wordmark::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  width: 1.35em;
+  height: 1em;
+  top: -0.26em;
+  left: -0.68em;
+  transform: rotate(-21deg);
+  background: url("/christmas/hat.svg") center / contain no-repeat;
+}
+
+.site-nav a[aria-current="page"],
+.site-nav a[aria-current="page"]:hover {
+  background: #ad1e35;
+  color: #fffaf0;
+}
+
+.week {
+  color: light-dark(#ad1e35, #ff9a94);
+  font-weight: 700;
+}
+
+/* Hang the garland from the header rule, beside the date on wide screens. */
+.page-head {
+  --garland-width: min(56%, 100% - 460px);
+  position: relative;
+  grid-template-columns: 1fr var(--garland-width);
+  padding-block: 28px 10px;
+}
+
+.page-head > * {
+  grid-column: 1;
+}
+
+.page-head::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto auto;
+  width: var(--garland-width);
+  aspect-ratio: 660 / 112;
+  background: url("/christmas/garland.svg") center top / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Check motion here, since an external SVG may not inherit the page's preference. */
+@media (prefers-reduced-motion: no-preference) {
+  .page-head::before {
+    background-image: url("/christmas/garland.svg#twinkle");
+  }
+}
+
+.card-head h2,
+.box-head h2 {
+  color: var(--ink);
+  padding-right: 42px;
+  background: url("/christmas/holly.svg") right top / 34px auto no-repeat;
+}
+
+/* Reserve a column for the scene so longer translations cannot overlap it. */
+.decide {
+  display: grid;
+  grid-template-columns: 4fr 5fr auto;
+  padding: 0 24px;
+  background: radial-gradient(ellipse at 60% 100%, #2f7864, transparent 62%), #0b493d;
+  color: #fffaed;
+  box-shadow: inset 0 0 0 1px #e6bb6d55;
+}
+
+.decide::before {
+  content: "";
+  grid-area: 1 / 2;
+  align-self: end;
+  width: 100%;
+  aspect-ratio: 560 / 120;
+  background: url("/christmas/winter.svg") center bottom / contain no-repeat;
+}
+
+.decide-text {
+  padding-block: 18px;
+}
+
+.decide-title {
+  font-size: 1.38rem;
+  line-height: 1.25;
+}
+
+.decide-go {
+  background: #fff5dc;
+  color: #912036;
+  min-height: 44px;
+}
+
+.decide:hover .decide-go {
+  background: #ffdf97;
+}
+
+@media (max-width: 799px) {
+  .page-head {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0;
+  }
+
+  .page-head::before {
+    position: static;
+    justify-self: center;
+    width: min(100%, 450px);
+    margin-bottom: 6px;
+  }
+
+  .decide {
+    grid-template-columns: auto 1fr;
+    gap: 6px;
+    padding: 16px 0 0 18px;
+    overflow: hidden;
+  }
+
+  .decide-text {
+    grid-column: 1 / -1;
+    padding: 0 18px 0 0;
+    gap: 4px;
+  }
+
+  .decide-title {
+    font-size: 1.2rem;
+  }
+
+  .decide-go {
+    margin-bottom: 16px;
+  }
+
+  .decide::before {
+    grid-row: 2;
+    max-width: 460px;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Frame just the tram and tree on phones. */
+  .decide::before {
+    max-width: 240px;
+    justify-self: end;
+    aspect-ratio: 260 / 120;
+    background-size: auto 100%;
+    background-position: 78% bottom;
+    mask-image: linear-gradient(to right, transparent, black 13%);
+  }
+}
+
+@media (max-width: 479px) {
+  .site-nav {
+    gap: 0;
+  }
+
+  .site-nav a:not(.wordmark) {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 359px) {
+  .site-nav a:not(.wordmark) {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+
+  .site-nav button {
+    margin-left: 1px;
+    min-width: 32px;
+    height: 32px;
+    padding-inline: 5px;
+  }
+}

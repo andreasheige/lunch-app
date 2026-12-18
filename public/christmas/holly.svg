@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 32">
+  <title>Holly with red berries</title>
+  <path fill="#3c8557" d="M28 22Q29 12 35 12Q33 6 41 6Q46 8 52 2Q49 12 53 15Q45 13 44 21Q37 17 34 24Z"/>
+  <path fill="#216545" d="M27 21Q24 10 18 11Q16 3 12 5Q6 6 2 0Q5 10 1 12Q10 10 10 18Q18 15 19 23Z"/>
+  <path fill="none" stroke="#92af5d" stroke-width="1.6" d="M6 6L27 22L48 7"/>
+  <g fill="#c22032">
+    <circle cx="23" cy="21" r="5.6"/><circle cx="33" cy="21" r="5.6"/>
+    <circle cx="28" cy="26" r="5.6" fill="#e4352d"/>
+  </g>
+  <path stroke="#ffb28e" stroke-linecap="round" stroke-width="2.4" d="M21 19h0M31 19h0M26 24h0"/>
+</svg>

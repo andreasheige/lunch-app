@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="twinkle" viewBox="0 0 660 112" fill="none">
+  <title>Fir garland with baubles and two glowing Advent stars</title>
+  <style>
+    .glint { opacity: .68 }
+    :target .glint { animation: glow 3.8s ease-in-out infinite }
+    :target .late { animation-delay: -1.9s }
+    @keyframes glow { 0%, 100% { opacity: .24 } 48% { opacity: 1 } }
+  </style>
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#fffdd5"/>
+      <stop offset=".18" stop-color="#ffdd7d"/>
+      <stop offset="1" stop-color="#ffb632" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="red" cx=".28" cy=".24" r=".78">
+      <stop stop-color="#ff7c54"/>
+      <stop offset=".47" stop-color="#d7322b"/>
+      <stop offset="1" stop-color="#941128"/>
+    </radialGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#cd801b"/>
+      <stop offset=".38" stop-color="#ffdd77"/>
+      <stop offset="1" stop-color="#dc8f26"/>
+    </linearGradient>
+
+    <!-- The branch points to the right. Stitch overlapping sprays along the curve. -->
+    <g id="fir" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M0 0Q28 -3 56 1M2 0L12 -9M6 0L21 -12M11 0L25 -10M15 -1L31 -12M21 -1L35 -9M26 -1L40 -10M30 -1L45 -8M36 -1L49 -6M42 0L54 -4"/>
+      <path d="M0 0L13 9M6 0L16 11M11 0L24 9M16 0L27 12M21 0L35 11M26 0L39 9M31 0L43 10M36 0L49 8M42 0L54 6"/>
+    </g>
+    <g id="spray">
+      <use xlink:href="#fir" color="#0b392c" transform="rotate(12)"/>
+      <use xlink:href="#fir" color="#16533d" transform="rotate(-16)"/>
+      <use xlink:href="#fir" color="#277052" transform="translate(6 0) rotate(20) scale(.8 .65)"/>
+      <use xlink:href="#fir" color="#438359" transform="translate(9 -1) rotate(-6) scale(.78 .6)"/>
+      <path d="M6 0L51 -5M13 0L36 12" stroke="#90a956" stroke-width="1.2"/>
+    </g>
+    <g id="holly">
+      <path d="M0 0Q-6 -12 -15 -10Q-18 -4 -28 -6Q-23 -1 -26 5Q-16 2 -12 7Q-5 5 0 0M0 0Q8 -11 14 -6Q19 -12 27 -11Q23 -5 26 -2Q19 -3 17 4Q11 2 7 6Z" fill="#287341"/>
+      <path d="M-23 -3L0 0L23 -8" stroke="#94ad50"/>
+      <g fill="url(#red)">
+        <circle cx="-4" cy="-2" r="4.8"/>
+        <circle cx="4.7" cy="-3" r="5"/>
+        <circle cx="1" cy="5" r="5.2"/>
+      </g>
+    </g>
+    <g id="bulb">
+      <circle r="12" fill="url(#light)"/>
+      <circle r="2.7" fill="#fffee6"/>
+    </g>
+    <g id="swag">
+      <path d="M12 -12Q158 77 330 -11" stroke="#0f402d" stroke-width="26"/>
+      <use xlink:href="#spray" transform="translate(7 -9) rotate(35)"/>
+      <use xlink:href="#spray" transform="translate(42 6) rotate(28)"/>
+      <use xlink:href="#spray" transform="translate(83 18) rotate(16)"/>
+      <use xlink:href="#spray" transform="translate(122 28) rotate(6)"/>
+      <use xlink:href="#spray" transform="translate(166 31) rotate(-4)"/>
+      <use xlink:href="#spray" transform="translate(210 28) rotate(-12)"/>
+      <use xlink:href="#spray" transform="translate(251 20) rotate(-18)"/>
+      <use xlink:href="#spray" transform="translate(291 7) rotate(-24)"/>
+      <use xlink:href="#fir" color="#216448" transform="translate(20 -8) rotate(85) scale(.74 .68)"/>
+      <use xlink:href="#fir" color="#30845b" transform="translate(83 16) rotate(-12) scale(.8 .6)"/>
+      <use xlink:href="#fir" color="#165038" transform="translate(204 34) rotate(9) scale(.74 .65)"/>
+      <use xlink:href="#fir" color="#277253" transform="translate(315 -3) rotate(130) scale(.85 .6)"/>
+      <path d="M16 0Q59 37 108 26Q162 61 220 29Q276 31 317 -2" stroke="#dfae4a" stroke-width="1.3"/>
+      <use xlink:href="#holly" transform="translate(45 10) rotate(34)"/>
+      <use xlink:href="#holly" transform="translate(107 27) rotate(8) scale(.84)"/>
+      <use xlink:href="#holly" transform="translate(169 29) rotate(-7)"/>
+      <use xlink:href="#holly" transform="translate(236 31) rotate(-22) scale(.85)"/>
+      <use xlink:href="#holly" transform="translate(293 11) rotate(-37)"/>
+      <use xlink:href="#bulb" x="21" y="5"/>
+      <use xlink:href="#bulb" x="70" y="26"/>
+      <use xlink:href="#bulb" x="131" y="37"/>
+      <use xlink:href="#bulb" x="197" y="39"/>
+      <use xlink:href="#bulb" x="264" y="23"/>
+      <g class="glint">
+        <use xlink:href="#bulb" x="84" y="12"/>
+        <use xlink:href="#bulb" x="149" y="23"/>
+        <use xlink:href="#bulb" x="215" y="18"/>
+        <use xlink:href="#bulb" x="282" y="8"/>
+      </g>
+    </g>
+
+    <g id="ball">
+      <path d="M-4 -15H4V-10H-4Z" fill="url(#gold)"/>
+      <circle r="12" fill="url(#red)"/>
+      <path d="M-11 -3Q0 3 11 -3M-11 2Q0 8 11 2" stroke="#ffdf92" stroke-width="1.5"/>
+      <ellipse cx="-5" cy="-6" rx="3" ry="1.6" transform="rotate(-34 -5 -6)" fill="#fffadc" opacity=".8"/>
+    </g>
+    <g id="ribbon">
+      <path d="M2 0C11 9 23 22 17 52L29 42L40 46Q37 15 2 0" fill="#ac1426"/>
+      <path d="M2 0C16 9 34 21 29 42L17 52C20 25 14 15 2 0" fill="#d82d2f"/>
+      <path d="M1 0C29 -22 45 -16 42 13C40 25 16 11 1 4Z" fill="#df3230"/>
+      <path d="M5 3Q40 0 42 13Q39 23 5 3" fill="#95102b"/>
+      <path d="M8 0Q38 -22 40 4Q34 -9 8 0" fill="#ff6850"/>
+    </g>
+    <g id="point">
+      <path d="M0 0L-4.3 -9L0 -25L4.3 -9Z" fill="#ed9e2e"/>
+      <path d="M0 0L-4.3 -9L0 -25Z" fill="#ffdc72"/>
+      <path d="M0 -3V-15" stroke="#fff9cd" stroke-width="1.4" stroke-dasharray="2 2"/>
+    </g>
+    <g id="star">
+      <use xlink:href="#point"/>
+      <use xlink:href="#point" transform="rotate(45)"/>
+      <use xlink:href="#point" transform="rotate(90)"/>
+      <use xlink:href="#point" transform="rotate(135)"/>
+      <use xlink:href="#point" transform="rotate(180)"/>
+      <use xlink:href="#point" transform="rotate(225)"/>
+      <use xlink:href="#point" transform="rotate(270)"/>
+      <use xlink:href="#point" transform="rotate(315)"/>
+      <circle r="17" fill="url(#light)"/>
+    </g>
+    <path id="spark" d="M0 -10Q1 -1 7 0Q1 1 0 10Q-1 1 -7 0Q-1 -1 0 -10" fill="#ebb038"/>
+  </defs>
+
+  <path d="M73 25V50M164 39V61M263 23V55M397 23V55M496 39V61M587 25V50" stroke="#c58e38" stroke-width="1.4"/>
+  <use xlink:href="#swag"/>
+  <use xlink:href="#swag" transform="translate(660) scale(-1 1)"/>
+  <g transform="translate(330 6)">
+    <use xlink:href="#ribbon"/>
+    <use xlink:href="#ribbon" transform="scale(-1 1)"/>
+    <rect x="-8" y="-6" width="16" height="17" rx="5" fill="url(#red)"/>
+  </g>
+  <use xlink:href="#ball" x="73" y="64"/>
+  <use xlink:href="#ball" x="587" y="64"/>
+  <use xlink:href="#ball" transform="translate(263 66) scale(.8)"/>
+  <use xlink:href="#ball" transform="translate(397 66) scale(.8)"/>
+  <use xlink:href="#star" x="164" y="81"/>
+  <use xlink:href="#star" x="496" y="81"/>
+  <g class="glint">
+    <circle cx="164" cy="81" r="31" fill="url(#light)" opacity=".8"/>
+    <use xlink:href="#spark" x="38" y="53"/>
+    <use xlink:href="#spark" x="209" y="70"/>
+    <use xlink:href="#spark" x="362" y="76"/>
+    <use xlink:href="#spark" x="546" y="60"/>
+  </g>
+  <g class="glint late">
+    <circle cx="496" cy="81" r="31" fill="url(#light)" opacity=".8"/>
+    <use xlink:href="#spark" x="112" y="67"/>
+    <use xlink:href="#spark" x="301" y="70"/>
+    <use xlink:href="#spark" x="453" y="78"/>
+    <use xlink:href="#spark" x="619" y="51"/>
+  </g>
+</svg>
