@@ -91,28 +91,8 @@ frame.querySelector('.controls').hidden = false;
 
 const clock = document.querySelector('.clock');
 const time = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm', timeStyle: 'medium' });
-// A browser can suspend its Refresh timer while asleep. Ask the server on wake and
-// periodically, without restarting the slideshow or leaving fullscreen during the break.
-let lastTick = Date.now();
-let lastCheck = lastTick;
-async function checkBreak() {
-  lastCheck = Date.now();
-  try {
-    const response = await fetch(location.href, { method: 'HEAD', cache: 'no-store' });
-    if (response.redirected && new URL(response.url).pathname === '/') location.replace('/');
-  } catch {
-    // Keep the images visible offline. Retry on reconnect or the next check.
-  }
-}
-window.addEventListener('online', checkBreak);
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden) checkBreak();
-});
 function tick() {
-  const now = Date.now();
-  if (now - lastTick > 5000 || now < lastTick || now - lastCheck >= 60_000) checkBreak();
-  lastTick = now;
-  clock.querySelector('time').textContent = time.format(now);
+  clock.querySelector('time').textContent = time.format(new Date());
 }
 tick();
 clock.hidden = false;
