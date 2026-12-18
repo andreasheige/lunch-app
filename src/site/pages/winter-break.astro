@@ -1,0 +1,128 @@
+---
+import WinterSwitch from '../components/WinterSwitch.astro';
+import '../styles/winter-break.css';
+
+// The text in each image is part of the punchline. Keep it in the alternative text too.
+const slides = [
+  [
+    'julbord-med-hela-personalstyrkan',
+    'En utvecklare och robotarna vid julbordet. God jul från mig och hela personalstyrkan.',
+  ],
+  ['glogg-i-kalla-gangen', 'Robotarna skålar mellan serverracken. Glögg i kalla gången.'],
+  ['den-gick-igenom-lokalt', 'En robot håller upp en klocka vid ett rött testresultat. Den gick igenom lokalt.'],
+  ['sankta-kontextfonster', 'Ett luciatåg av utvecklare och robotar. Sankta kontextfönster.'],
+  ['bara-byta-modell', 'Robotar försöker passa ihop helt olika kontakter. Det ska bara vara att byta modell.'],
+  ['liten-docker-image', 'En liten HTML-fil och en fraktcontainer på 2,8 GB. Det är bara en liten Docker-image.'],
+  [
+    'tomten-laste-onskelistan',
+    'Robottomtar packar bland annat källor, VRAM och en ångraknapp. Tomten läste önskelistan.',
+  ],
+  ['samma-spec-tre-losningar', 'Tre olika byggen med varsin godkänd stämpel. Samma spec. Tre lösningar.'],
+  [
+    'kallan-till-sanningen',
+    'Röda pärmar märkta Slutversion, Slutversion NY och Slutversion NY PÅ RIKTIGT. Vilken är källan till sanningen?',
+  ],
+  ['alla-foljde-instruktionerna', 'En liten robot hänger i takets juldekoration. Alla följde instruktionerna.'],
+  [
+    'en-liten-andring',
+    'En utvecklare pekar på en ändring bland många ikryssade följdändringar. Det är bara en liten ändring.',
+  ],
+  [
+    'kubernetes-forsoker-igen',
+    'En skopa lastar kuber i en behållare märkt CrashLoopBackOff. Kubernetes försöker igen.',
+  ],
+  ['matrix-valj-julgodis', 'En röd och en grön marsipangris mot en bakgrund av kod. Välj julgodis.'],
+  ['ett-kundbegrepp', 'Robotar visar skyltar med kund, användare och kontakt. Vi har bara ett kundbegrepp.'],
+  ['vart-tog-fokus-vagen', 'En robot trampar på Tab och en blå linje går kors och tvärs. Vart tog fokus vägen?'],
+  [
+    'produktionslarm-pa-julfesten',
+    'Ett produktionslarm mitt i julfesten. Seven agents approved the PR. Guess who’s on call.',
+  ],
+  ['snyggt-svar-gammal-kalla', 'En robot serverar ett vackert svar från en gammal policy. Snyggt svar. Gammal källa.'],
+  ['den-korta-kravspecen', 'En kravlista rullar ut över hela arbetsbordet. Vi börjar med den korta kravspecen.'],
+  ['den-sista-lussebullen', 'Utvecklaren och hans robotar runt ett långt julbord. Den sista lussebullen.'],
+  [
+    'basimagen-i-sakerhetskontrollen',
+    'En container stoppas på rullbandet. Basimagen får stanna i säkerhetskontrollen.',
+  ],
+  ['hela-kontexten', 'En liten robot bär en stor pappershög åt tre andra robotar. Alla behövde hela kontexten.'],
+  ['jo-den-kor-lokalt', 'En stor fläkt kyler datorn medan en robot serverar fika. Jo, den kör lokalt.'],
+  [
+    'overlamnat-men-vad-ar-klart',
+    'Robotarna lämnar över en checklista där acceptanskriterier saknas. Överlämnat. Men vad är klart?',
+  ],
+  ['var-kommer-siffran-ifran', 'En lysande kabel förbinder statistiktavlan med export.csv. Var kommer siffran ifrån?'],
+].map(([id, alt]) => ({ src: `/code-factory/${id}.webp`, alt }));
+---
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071827">
+    <meta name="robots" content="noindex">
+    <title>Lunchit har julledigt – åter 11 januari</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <WinterSwitch display />
+    <script is:inline type="module" src="/winter-break.js"></script>
+  </head>
+  <body>
+    <div class="night" aria-hidden="true">
+      <div class="aurora"></div>
+      <div class="stars"></div>
+      <div class="landscape"></div>
+      <div class="snow"></div>
+    </div>
+    <main>
+      <header>
+        <div class="logo">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges">
+            <path fill="#b9eedc" d="M7 1h2v3H8v2H6V3h1zm6 1h2v3h-1v2h-2V4h1z"/>
+            <path fill="#e3563e" d="M2 8h16v10h-2v2H4v-2H2zM18 10h4v2h1v4h-1v1h-4v-2h3v-3h-3z"/>
+            <path fill="#ff9773" d="M3 9h2v9H3z"/>
+            <path d="M2 8h16v2H2zm7 3h2v2h2v2h-2v2H9v-2H7v-2h2zM1 21h19v1H1z"/>
+          </svg>
+          lunchit
+        </div>
+        <div class="clock" hidden>
+          <span>Göteborg</span>
+          <time></time>
+        </div>
+      </header>
+      <section class="message" aria-labelledby="break-title">
+        <p class="status">Viloläge</p>
+        <h1 id="break-title">Lunchit-gänget <span>är ledigt.<span class="cursor" aria-hidden="true"></span></span></h1>
+        <p class="return">Vi är tillbaka den <strong>11 januari.</strong></p>
+      </section>
+      <section class="frame" aria-label="Bildspel från Code Factory" data-slides={JSON.stringify(slides)}>
+        <div class="screen">
+          <img src={slides[0].src} alt={slides[0].alt} fetchpriority="high">
+        </div>
+        <div class="controls" hidden>
+          <span class="counter"><span id="current">01</span> / {slides.length}</span>
+          <div class="transport">
+            <button type="button" id="prev" aria-label="Föregående bild">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14m12-13L9 12l9 6z"/></svg>
+            </button>
+            <button type="button" id="play" aria-label="Pausa bildspel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path class="pause-icon" d="M8 5v14M16 5v14" stroke-width="4"/>
+                <path class="play-icon" d="M7 4v16l13-8z"/>
+              </svg>
+            </button>
+            <button type="button" id="next" aria-label="Nästa bild">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 6l9 6-9 6z"/></svg>
+            </button>
+          </div>
+          <button type="button" id="expand" aria-label="Visa i helskärm" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="enter-icon" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/>
+              <path class="exit-icon" d="M10 4v6H4m16 0h-6V4m0 16v-6h6M4 14h6v6"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

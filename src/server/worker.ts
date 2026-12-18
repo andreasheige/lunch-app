@@ -13,6 +13,7 @@ import type {
   Weekday,
   YesterdayResponse,
 } from '../shared/types.ts';
+import { winterRedirect } from '../shared/winter-break.ts';
 import { addDiets, type Classified, DIET_PROMPT, parseModelDiets, unlabelledDishes } from './diet.ts';
 import {
   addServed,
@@ -561,6 +562,10 @@ export default {
 
   async fetch(request, env, ctx): Promise<Response> {
     const { pathname } = new URL(request.url);
+    const redirect = winterRedirect(pathname);
+    if (redirect && (request.method === 'GET' || request.method === 'HEAD')) {
+      return new Response(null, { status: 302, headers: { location: redirect, 'cache-control': 'no-store' } });
+    }
     if (pathname === '/report') return handleReport(request, env);
     if (pathname === '/salad') return handleSalad(request, env);
     if (pathname === '/releases.json') {

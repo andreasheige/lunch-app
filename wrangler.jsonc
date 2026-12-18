@@ -6,7 +6,19 @@
     "directory": "./dist",
     "binding": "ASSETS",
     // dist/lunch.json is a build-time snapshot; the Worker serves it live instead.
-    "run_worker_first": ["/lunch.json", "/report", "/releases.json", "/rate", "/ratings.json", "/stats.json"]
+    "run_worker_first": [
+      "/",
+      "/news",
+      "/news/*",
+      "/stats",
+      "/winter-break",
+      "/lunch.json",
+      "/report",
+      "/releases.json",
+      "/rate",
+      "/ratings.json",
+      "/stats.json"
+    ]
   },
   // Workers AI, for veg/fish/meat guesses on dishes the restaurant doesn't label (see diet.ts).
   "ai": { "binding": "AI" },
