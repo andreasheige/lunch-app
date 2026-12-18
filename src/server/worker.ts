@@ -13,7 +13,7 @@ import type {
   Weekday,
   YesterdayResponse,
 } from '../shared/types.ts';
-import { winterRedirect } from '../shared/winter-break.ts';
+import { winterPage } from '../shared/winter-break.ts';
 import { addDiets, type Classified, DIET_PROMPT, parseModelDiets, unlabelledDishes } from './diet.ts';
 import {
   addServed,
@@ -562,9 +562,18 @@ export default {
 
   async fetch(request, env, ctx): Promise<Response> {
     const { pathname } = new URL(request.url);
-    const redirect = winterRedirect(pathname);
-    if (redirect && (request.method === 'GET' || request.method === 'HEAD')) {
-      return new Response(null, { status: 302, headers: { location: redirect, 'cache-control': 'no-store' } });
+    const winter = request.method === 'GET' || request.method === 'HEAD' ? winterPage(pathname) : null;
+    if (winter?.redirect) {
+      return new Response(null, { status: 302, headers: { location: winter.redirect, 'cache-control': 'no-store' } });
+    }
+    if (winter?.refresh) {
+      const asset = await env.ASSETS.fetch(request);
+      // A browser revalidating yesterday's HTML needs the new refresh header too.
+      if (!asset.ok && asset.status !== 304) return asset;
+      const page = new Response(asset.body, asset);
+      page.headers.set('refresh', winter.refresh);
+      page.headers.set('cache-control', 'no-store');
+      return page;
     }
     if (pathname === '/report') return handleReport(request, env);
     if (pathname === '/salad') return handleSalad(request, env);

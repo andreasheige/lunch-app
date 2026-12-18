@@ -4,7 +4,6 @@ import { SITE } from '../snapshot.ts';
 import '../styles/site.css';
 import '../styles/christmas.css';
 import Nav from './Nav.astro';
-import WinterSwitch from './WinterSwitch.astro';
 
 interface Props {
   title: string;
@@ -51,7 +50,6 @@ const url = `${SITE}${path}`;
   </script>
   <script is:inline src={`/${script}`} type="module"></script>
   <script is:inline src="/theme.js" type="module"></script>
-  <WinterSwitch />
   <slot name="head" />
 </head>
 <body data-title={titleKey}>
