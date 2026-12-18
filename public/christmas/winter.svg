@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 120">
+  <title>A blue and white Gothenburg tram in the snow</title>
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".18" stop-color="white"/>
+      <stop offset=".84" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="hills"><rect width="560" height="120" fill="url(#fade)"/></mask>
+    <radialGradient id="glow">
+      <stop stop-color="#fffdd5"/>
+      <stop offset="1" stop-color="#ffbf3e" stop-opacity="0"/>
+    </radialGradient>
+    <path id="spark" fill="#ffefb0" d="M0 -7Q.6 -.5 5 0Q.6 .5 0 7Q-.6 .5 -5 0Q-.6 -.5 0 -7"/>
+    <g id="fir">
+      <path d="M-1 0V-10H1V0" fill="#5b3526"/>
+      <path d="M0 -82L12 -53L7 -55L21 -32L13 -35L28 -9Q0 0 -28 -9L-13 -35L-21 -32L-7 -55L-12 -53Z" fill="currentColor"/>
+      <path d="M0 -82L13 -52L5 -56Q1 -52 -5 -55L-13 -51L-7 -63L-6 -60L1 -64L-4 -65Z
+               M-9 -52L-8 -46L0 -47L-5 -43Q8 -39 13 -46L22 -31L12 -34L13 -30L0 -35L-11 -32L-9 -35L-22 -30Z
+               M-16 -29L-11 -24L-1 -26L-8 -22Q5 -17 17 -28L29 -9L19 -11L20 -8L7 -12Q-2 -6 -11 -12L-17 -8L-16 -12L-28 -8Z" fill="#dfebe1"/>
+    </g>
+    <g id="window">
+      <rect width="10" height="14" fill="#ffe39a" stroke="#fff9e4" stroke-width="1.5"/>
+      <path d="M5 0V14M0 6H10" stroke="#b65a3b"/>
+    </g>
+    <g id="house">
+      <path d="M-19 0V-40L0 -61L19 -40V0" fill="currentColor"/>
+      <path d="M19 0V-40L51 -37V0" fill="#863733"/>
+      <path d="M0 -61L36 -60L55 -37L19 -37Z" fill="#bcd7d3"/>
+      <path d="M23 -57V-70H30V-57" fill="#9c463c"/>
+      <path d="M22 -70H31M-23 -37L0 -62H36L55 -38M0 -61L20 -37M16 -38H55" stroke="#fff3dc" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M-18 -38V0M18 -38V0M50 -35V0" stroke="#fff3dc" stroke-width="2"/>
+      <use xlink:href="#window" x="-5" y="-44"/>
+      <use xlink:href="#window" x="-12" y="-22"/>
+      <use xlink:href="#window" x="24" y="-26"/>
+      <use xlink:href="#window" x="36" y="-26"/>
+      <path d="M3 0V-22H13V0" fill="#235946" stroke="#fff4dd" stroke-width="1.5"/>
+    </g>
+    <g id="tram-window">
+      <rect width="14" height="19" rx="1.7" fill="#ffdc8a" stroke="#175677" stroke-width="1.5"/>
+      <path d="M1 14L10 1H13L1 18" fill="#fff5ce"/>
+      <path d="M0 5H14" stroke="#4d6672"/>
+    </g>
+    <g id="tram">
+      <path d="M33 8L51 -6L40 -14H61L73 -6L54 9M24 -15H76" stroke="#102f2d" stroke-width="2" fill="none"/>
+      <path d="M4 49H139V57H4Z" fill="#1e3d45"/>
+      <rect width="143" height="50" y="4" fill="#3989be" rx="7"/>
+      <path d="M1 33V10H101V33H143V37H1Z" fill="#fff6de"/>
+      <rect width="44" x="99" y="4" height="50" fill="#2172ae" rx="7"/>
+      <path d="M99 35Q122 39 143 35V9H99Z" fill="#fff6de"/>
+      <path d="M0 10Q-2 2 7 2H137Q143 2 144 10Z" fill="#9abfc2"/>
+      <path d="M2 5Q13 -2 27 3Q36 -2 47 2H93Q105 -2 113 2Q134 -2 141 5" stroke="#fff8e6" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <use xlink:href="#tram-window" x="5" y="13"/>
+      <use xlink:href="#tram-window" x="23" y="13"/>
+      <use xlink:href="#tram-window" x="41" y="13"/>
+      <use xlink:href="#tram-window" x="59" y="13"/>
+      <path d="M78 53V12H95V53" fill="#246291" stroke="#173b55" stroke-width="1.5"/>
+      <path d="M80 15H85V36H80ZM88 15H93V36H88Z" fill="#ffd38d"/>
+      <rect x="103" y="13" width="36" height="19" rx="3" fill="#234862"/>
+      <path d="M108 14H118L106 31H104V21ZM131 14H136L124 31H119Z" fill="#4a7588"/>
+      <path d="M121 13V32" stroke="#fef3db" stroke-width="2"/>
+      <path d="M1 38H77M96 38Q120 44 143 38" stroke="#ffedba" stroke-width="1.5" fill="none"/>
+      <path d="M2 53H100Q122 57 141 53" stroke="#0e4661" stroke-width="3" fill="none"/>
+      <g fill="#fff6b8">
+        <circle cx="106" cy="46" r="3"/>
+        <circle cx="136" cy="46" r="3"/>
+        <circle cx="106" cy="46" r="10" fill="url(#glow)"/>
+        <circle cx="136" cy="46" r="10" fill="url(#glow)"/>
+      </g>
+      <circle cx="121" cy="38" r="7" stroke="#135b39" stroke-width="5" fill="none"/>
+      <circle cx="121" cy="38" r="7" stroke="#ffce5e" stroke-width="2" stroke-dasharray="2 5" fill="none"/>
+      <path d="M115 27L127 34V27L115 34Z" fill="#e62529"/>
+    </g>
+  </defs>
+
+  <g fill="#fff9df">
+    <use xlink:href="#spark" x="37" y="50"/>
+    <use xlink:href="#spark" x="196" y="21"/>
+    <use xlink:href="#spark" x="384" y="18"/>
+    <use xlink:href="#spark" x="516" y="51"/>
+    <use xlink:href="#spark" x="104" y="15"/>
+    <use xlink:href="#spark" x="273" y="34"/>
+    <use xlink:href="#spark" x="485" y="31"/>
+    <path stroke="#fff6cd" stroke-linecap="round" stroke-width="2.6" d="M10 19h0M22 73h0M57 18h0M66 33h0M81 63h0M119 41h0M142 19h0M170 8h0M209 38h0M222 13h0M249 24h0M278 10h0M294 30h0M313 13h0M346 9h0M361 28h0M399 31h0M411 11h0M423 49h0M468 12h0M490 53h0M508 19h0M541 74h0M551 22h0"/>
+  </g>
+  <g mask="url(#hills)">
+    <path d="M0 113Q85 79 179 82T363 78Q441 54 560 110V120H0" fill="#75aba0"/>
+    <use xlink:href="#fir" color="#437767" transform="translate(85 101) scale(.55)"/>
+    <use xlink:href="#fir" color="#417a62" transform="translate(405 92) scale(.64)"/>
+    <use xlink:href="#fir" color="#40755e" transform="translate(489 105) scale(.59)"/>
+    <use xlink:href="#house" color="#cf5941" transform="translate(211 97) scale(.72)"/>
+    <use xlink:href="#house" color="#bc3831" transform="translate(148 99) scale(1.05)"/>
+    <use xlink:href="#fir" color="#20634f" transform="translate(247 102) scale(.78)"/>
+    <path d="M0 112Q76 86 191 96T440 91Q505 91 560 110V120H0" fill="#c6dfdb"/>
+    <path d="M190 110H433" stroke="#85aba8" stroke-width="4"/>
+    <use xlink:href="#tram" transform="translate(271 52)"/>
+    <use xlink:href="#fir" color="#165340" transform="translate(105 112) scale(.99)"/>
+    <use xlink:href="#fir" color="#1a5d41" transform="translate(448 114) scale(1.12)"/>
+    <g fill="#ffcf51">
+      <circle cx="448" cy="24" r="24" fill="url(#glow)"/>
+      <path d="M448 12L451 20L460 21L453 27L455 35L448 30L441 35L443 27L436 21L445 20Z"/>
+      <circle cx="445" cy="48" r="2.3"/><circle cx="455" cy="55" r="2.2"/>
+      <circle cx="438" cy="66" r="2.4"/><circle cx="459" cy="77" r="2.4"/>
+      <circle cx="432" cy="85" r="2.4"/><circle cx="447" cy="91" r="2.1"/>
+    </g>
+    <g fill="#ec4934">
+      <circle cx="451" cy="42" r="2.5"/><circle cx="449" cy="65" r="3"/>
+      <circle cx="441" cy="79" r="3"/><circle cx="465" cy="90" r="3"/>
+    </g>
+    <path d="M0 118Q77 90 170 107T337 115Q467 100 560 117V120H0" fill="#fff7df"/>
+  </g>
+</svg>

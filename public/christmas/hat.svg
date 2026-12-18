@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 32">
+  <title>Santa hat</title>
+  <path fill="#ad152a" d="M37 18C32 -4 13 -4 4 17L14 12L9 18Z"/>
+  <path fill="#e83935" d="M37 18Q24 -11 6 13Q10 10 16 9L10 19Z"/>
+  <g fill="#fffdf3" stroke="#dac6a8" stroke-linejoin="round">
+    <circle cx="5.6" cy="17" r="5"/>
+    <path d="M10 24Q7 24 8 19Q8 16 15 15Q30 12 38 16Q42 18 39 24Q37 26 33 24Q23 22 10 24Z"/>
+  </g>
+</svg>
